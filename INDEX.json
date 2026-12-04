@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e154-claude-research-r2-2026-11-23",
+  "seal": "OMEGA-000000087",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-23T21:15:43Z",
+  "sealed_merkle_root": "adb1d3f9a6a1bd1051d7dd2f36575b8be205865426f37e58d8555cb5e7826887",
+  "root_matches": true,
+  "study_verdict": "PASS"
+ }
+]

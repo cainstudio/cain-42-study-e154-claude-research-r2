@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e154-claude-research-r2-2026-11-23": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e154-claude-research-r2-2026-11-23/",
+   "decision_id": "fd_da93e6840346428592e75728",
+   "ip_flagged": 0,
+   "merkle_root": "adb1d3f9a6a1bd1051d7dd2f36575b8be205865426f37e58d8555cb5e7826887",
+   "seal_label": "OMEGA-000000087",
+   "seal_number": 87,
+   "sealed_at": "2026-11-23T21:15:43Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e154_offline.py: exit 0 \u00b7 19/19 checks passed"
+  }
+ }
+}
